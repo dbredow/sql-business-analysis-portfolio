@@ -71,6 +71,7 @@ Supporting controls include `pipeline_run_log` and `data_validation_results`. SQ
 - [Data model and ERD](./documentation/data_model.md)
 - [Cleansing process map](./documentation/cleansing_process.md)
 - [Use Case 01 — Written Premium validation](./documentation/use_case_01_written_premium.md)
+- [Use Case 02 — Date standardisation and ambiguity handling](./documentation/use_case_02_date_standardisation.md)
 - [Development plan and delivery roadmap](./documentation/development_plan.md)
 - [Power BI reporting](./documentation/powerbi_reporting.md)
 
@@ -113,6 +114,23 @@ Of the original 23 exception records:
 The six outstanding records have not been replaced with zero or another assumed premium. Any such treatment requires an explicit business decision and supporting approval.
 
 This is a **Written Premium field-level result only**. It does not mean 94 policies are fully cleansed or ready for the final clean table. Other required fields must pass validation before a policy can be released as clean.
+
+## Date standardisation investigation
+
+A second use case has been added to document the exploratory work on inconsistent inception-date formats.
+
+Initial profiling of 35 slash-separated numeric dates found both UK-shaped and US-shaped values in each source system, as well as ambiguous dates:
+
+| Source system | UK-shaped | US-shaped | Ambiguous |
+|---|---:|---:|---:|
+| SystemA | 5 | 5 | 8 |
+| SystemB | 6 | 5 | 6 |
+
+The investigation also established that `CountryRaw` represents risk location, not the locale of the system that created the date. Neither risk location nor source-system name currently provides enough evidence to choose a date convention for every record.
+
+The use case documents the SQL techniques explored — `REGEXP`, `TRIM()`, `SUBSTRING_INDEX()`, `CAST()`, CTEs, `CASE` and `STR_TO_DATE()` — and the distinction between recognising a date pattern and proving its meaning or calendar validity.
+
+**This is profiling and design work, not a completed date conversion.** Ambiguous values require reliable source metadata or an approved business decision; invalid or unresolved values must be routed to exceptions. The agreed display convention is DD/MM/YYYY, while parsed values should be stored as MySQL `DATE` values.
 
 ## Design principles and governance
 
@@ -157,23 +175,30 @@ Examples of deterministic technical treatments include trimming whitespace or up
 - Revalidated all 100 Written Premium values: 94 Valid and 6 Exception.
 - Resolved 17 formatting exceptions after successful revalidation.
 - Confirmed 6 outstanding Written Premium exceptions: two blank, two `TBC`, two whitespace-only.
-- Saved and labelled the SQL scripts documenting the execution sequence.
+- Profiled slash-separated numeric inception dates by source system and identified UK-shaped, US-shaped and ambiguous values.
+- Investigated the relationship between risk-location country, source system and date representation; neither currently establishes a reliable date convention for every record.
+- Documented the date-standardisation investigation and outstanding design decisions in Use Case 02.
 
 ### Current stage
 
 **Written Premium — 94 Valid, 6 Outstanding exceptions.** The six outstanding records require investigation and a business decision; no replacement value has been assumed.
 
+**Date standardisation — exploratory profiling documented.** Final parsing, source-format confirmation and calendar validation remain outstanding.
+
 ### Next stages
 
 1. Profile CurrencyCode, including whitespace, case, recognised ISO currency codes and unknown/placeholder values.
-2. Agree CurrencyCode cleansing and validation rules, distinguishing deterministic formatting from business decisions.
-3. Clean CurrencyCode in staging, revalidate and reconcile its exception register.
-4. Continue field-by-field through commission percentage, dates, reporting year, country and other required fields.
-5. Investigate the six outstanding Written Premium exceptions and record any approved business decision.
-6. Create SQL reporting views for pipeline progress, field validation, exception management and reconciliation.
-7. Connect Power BI to the MySQL reporting views and build the dashboard iteratively.
-8. Load fully validated policies to the final clean table.
-9. Complete whole-policy reconciliation, rerun testing and end-to-end QA.
+2. Establish reliable date-format metadata or approved rules for interpreting ambiguous inception and expiry dates.
+3. Complete inception-date parsing and calendar validation in staging; then apply the same process to expiry dates.
+4. Validate that each expiry date is later than its inception date.
+5. Agree CurrencyCode cleansing and validation rules, distinguishing deterministic formatting from business decisions.
+6. Clean CurrencyCode in staging, revalidate and reconcile its exception register.
+7. Continue field-by-field through commission percentage, reporting year, country and other required fields.
+8. Investigate the six outstanding Written Premium exceptions and record any approved business decision.
+9. Create SQL reporting views for pipeline progress, field validation, exception management and reconciliation.
+10. Connect Power BI to the MySQL reporting views and build the dashboard iteratively.
+11. Load fully validated policies to the final clean table.
+12. Complete whole-policy reconciliation, rerun testing and end-to-end QA.
 
 ## Power BI dashboard
 
@@ -215,6 +240,7 @@ MySQL, SQL development, regular expressions, string manipulation, data profiling
     ├── data_model.md
     ├── cleansing_process.md
     ├── use_case_01_written_premium.md
+    ├── use_case_02_date_standardisation.md
     ├── development_plan.md
     └── powerbi_dashboard_concept.md
 ```
