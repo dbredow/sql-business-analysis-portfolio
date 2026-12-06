@@ -142,3 +142,12 @@ Planned structure as the project develops:
     ├── process_flows.md
     └── test_plan.md
 ```
+
+
+## Learning articles
+
+The following standalone guides document the practical SQL exercises completed during this project:
+
+- [Recursive CTEs for Policy Renewal Chains](documentation/recursive_cte_policy_renewal_chain_guide.md) — anchor and recursive members, self-referencing policy relationships, renewal levels and traversal considerations.
+- [FIND_IN_SET() for Recursive CTE Path Tracking](documentation/find_in_set_recursive_cte_path_tracking.md) — comma-separated visited paths, branching renewal chains and path-level cycle prevention.
+- [MySQL Triggers for Automatic Policy Auditing](documentation/mysql_triggers_policy_audit_guide.md) — row-level trigger behaviour, NEW and OLD values, and an AFTER INSERT audit example.
