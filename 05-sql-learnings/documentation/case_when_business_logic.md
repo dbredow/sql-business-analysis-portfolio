@@ -187,7 +187,7 @@ Choose based on the business requirement.
 ## 9. Practice exercises
 
 ### Exercise 1 – Explain the claim-cost rule
-Using the transaction example, explain why the recovery is subtracted and why the premium transaction contributes zero.
+Using the transaction example, explain why the recovery is subtracted and why the reserve and adjustment transactions contribute zero under the example rule.
 
 ### Exercise 2 – Add a new transaction type
 Suppose transaction type 4 is a claim expense that should increase claim cost. Add another WHEN condition.
