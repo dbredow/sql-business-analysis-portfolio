@@ -1,5 +1,9 @@
 # Project 07 — Binder Development Triangles
 
+![PPP Travel & PA development triangle](images/Triangles%20Image.PNG)
+
+[Open the Power BI report file](images/PPP%20Triangles.pbix)
+
 ## Objective
 Build a SQL-driven binder development dataset and reproduce a Travel & PA development triangle in Power BI, using a binder family with annual Year of Account (YOA) agreements.
 
