@@ -19,8 +19,9 @@ Unlike the applied projects, this section is organised by SQL concept rather tha
 ### Window functions
 - [Cumulative Window Functions](documentation/cumulative_window_functions.md) — SUM() OVER(), PARTITION BY, ORDER BY and window frames for running totals.
 
-### Conditional logic
-- [CASE WHEN – Turning Business Rules into Data](documentation/case_when_business_logic.md) — conditional expressions, conditional aggregation, transaction classification and performance indicators.
+### Conditional logic and pivoting
+- [CASE WHEN – Turning Business Rules into Data](documentation/case_when_business_logic.md) — conditional expressions, transaction classification and performance indicators.
+- [Conditional Aggregation – Pivoting YOA Rows into Columns](documentation/conditional_aggregation_pivot_yoa.md) — using SUM(CASE WHEN...) to reshape development data into YOA columns, with important grain and ratio checks.
 
 ## How this library will grow
 
