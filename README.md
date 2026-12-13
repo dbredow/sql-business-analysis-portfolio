@@ -92,6 +92,17 @@ Key areas include:
 
 [View Project 04](./04-insurance-data-cleansing/)
 
+### 05 — SQL Learnings & Reference Library
+
+A standalone library of reusable SQL learning notes collected across the portfolio. Each guide explains a SQL concept in plain English, breaks down the syntax, highlights common mistakes and includes practical exercises.
+
+Current topics include:
+- TIMESTAMPDIFF() and development-month calculations
+- Cumulative window functions and running totals
+- CASE WHEN, conditional aggregation and business rules
+
+[View Project 05 — SQL Learnings](./05-sql-learnings/)
+
 ## Skills & Technologies
 
 **Business Analysis**
