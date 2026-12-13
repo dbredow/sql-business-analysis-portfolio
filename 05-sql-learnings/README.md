@@ -6,6 +6,13 @@ Unlike the applied projects, this section is organised by SQL concept rather tha
 
 ## Learning guides
 
+### Recursive SQL and path tracking
+- [Recursive CTEs for Policy Renewal Chains](documentation/recursive_cte_policy_renewal_chain_guide.md) — anchor and recursive members, self-referencing relationships and renewal lineage.
+- [FIND_IN_SET() for Recursive CTE Path Tracking](documentation/find_in_set_recursive_cte_path_tracking.md) — tracking visited IDs and preventing repeated traversal along a path.
+
+### Triggers and audit controls
+- [MySQL Triggers for Policy Auditing](documentation/mysql_triggers_policy_audit_guide.md) — trigger timing, OLD and NEW values, and audit logging.
+
 ### Date and time calculations
 - [TIMESTAMPDIFF() and Development Month](documentation/timestampdiff_development_month.md) — date differences, MAKEDATE(), elapsed months and one-based development-period numbering.
 
