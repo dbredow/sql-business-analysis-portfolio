@@ -1,0 +1,468 @@
+{
+  "version": 1,
+  "updated": "2026-12-15",
+  "description": "Curated searchable index of the business analysis and data portfolio. GitHub Markdown and SQL files remain the source of truth.",
+  "items": [
+    {
+      "id": "p05-recursive-renewals",
+      "title": "Recursive CTEs for Policy Renewal Chains",
+      "project": "05",
+      "projectName": "SQL Learnings",
+      "type": "Learning guide",
+      "path": "05-sql-learnings/documentation/recursive_cte_policy_renewal_chain_guide.md",
+      "summary": "Follow policy renewal relationships using anchor and recursive members; understand hierarchy traversal and renewal lineage.",
+      "keywords": [
+        "recursive cte",
+        "with recursive",
+        "anchor member",
+        "recursive member",
+        "policy",
+        "renewals",
+        "hierarchy",
+        "self join",
+        "lineage",
+        "MySQL"
+      ]
+    },
+    {
+      "id": "p05-find-in-set",
+      "title": "FIND_IN_SET() for Recursive CTE Path Tracking",
+      "project": "05",
+      "projectName": "SQL Learnings",
+      "type": "Learning guide",
+      "path": "05-sql-learnings/documentation/find_in_set_recursive_cte_path_tracking.md",
+      "summary": "Track visited IDs in a recursive query and prevent repeated traversal along a path.",
+      "keywords": [
+        "find_in_set",
+        "recursive cte",
+        "cycle detection",
+        "visited path",
+        "comma separated",
+        "policy renewals",
+        "MySQL"
+      ]
+    },
+    {
+      "id": "p05-locate-find",
+      "title": "LOCATE() vs FIND_IN_SET() for Recursive CTE Path Tracking",
+      "project": "05",
+      "projectName": "SQL Learnings",
+      "type": "Learning guide",
+      "path": "05-sql-learnings/documentation/locate_vs_find_in_set_recursive_cte_cycle_detection.md",
+      "summary": "Compare string-search approaches for detecting previously visited records in recursive paths.",
+      "keywords": [
+        "locate",
+        "find_in_set",
+        "recursive",
+        "cycle detection",
+        "string functions",
+        "path tracking"
+      ]
+    },
+    {
+      "id": "p05-recursive-plain",
+      "title": "LOCATE and FIND_IN_SET in Recursive CTEs — Plain English",
+      "project": "05",
+      "projectName": "SQL Learnings",
+      "type": "Learning guide",
+      "path": "05-sql-learnings/documentation/locate_find_in_set_recursive_ctes_plain_english.md",
+      "summary": "A plain-English explanation of anchor rows, recursive steps and path tracking.",
+      "keywords": [
+        "locate",
+        "find_in_set",
+        "recursive cte",
+        "plain english",
+        "anchor",
+        "recursion"
+      ]
+    },
+    {
+      "id": "p05-cumulative",
+      "title": "Cumulative Window Functions",
+      "project": "05",
+      "projectName": "SQL Learnings",
+      "type": "Learning guide",
+      "path": "05-sql-learnings/documentation/cumulative_window_functions.md",
+      "summary": "Build running totals using SUM() OVER(), PARTITION BY, ORDER BY and window frames.",
+      "keywords": [
+        "window functions",
+        "sum over",
+        "partition by",
+        "order by",
+        "running total",
+        "cumulative",
+        "premium",
+        "paid claims",
+        "development triangle"
+      ]
+    },
+    {
+      "id": "p05-case",
+      "title": "CASE WHEN — Turning Business Rules into Data",
+      "project": "05",
+      "projectName": "SQL Learnings",
+      "type": "Learning guide",
+      "path": "05-sql-learnings/documentation/case_when_business_logic.md",
+      "summary": "Translate business rules into conditional SQL expressions and performance indicators.",
+      "keywords": [
+        "case when",
+        "conditional logic",
+        "business rules",
+        "classification",
+        "aggregation",
+        "sql"
+      ]
+    },
+    {
+      "id": "p05-pivot",
+      "title": "Conditional Aggregation — Pivoting YOA Rows into Columns",
+      "project": "05",
+      "projectName": "SQL Learnings",
+      "type": "Learning guide",
+      "path": "05-sql-learnings/documentation/conditional_aggregation_pivot_yoa.md",
+      "summary": "Use SUM(CASE WHEN...) to reshape development data into YOA columns; consider grain and ratio checks.",
+      "keywords": [
+        "conditional aggregation",
+        "pivot",
+        "sum case when",
+        "yoa",
+        "year of account",
+        "development triangle",
+        "grain",
+        "loss ratio"
+      ]
+    },
+    {
+      "id": "p05-trigger",
+      "title": "MySQL Triggers for Policy Auditing",
+      "project": "05",
+      "projectName": "SQL Learnings",
+      "type": "Learning guide",
+      "path": "05-sql-learnings/documentation/mysql_triggers_policy_audit_guide.md",
+      "summary": "Understand trigger timing, OLD and NEW values, and audit logging for policy changes.",
+      "keywords": [
+        "trigger",
+        "audit",
+        "old",
+        "new",
+        "before insert",
+        "after insert",
+        "policy",
+        "database automation"
+      ]
+    },
+    {
+      "id": "p05-timestamp",
+      "title": "TIMESTAMPDIFF() and Development Month",
+      "project": "05",
+      "projectName": "SQL Learnings",
+      "type": "Learning guide",
+      "path": "05-sql-learnings/documentation/timestampdiff_development_month.md",
+      "summary": "Calculate elapsed months with TIMESTAMPDIFF(), MAKEDATE() and one-based development-period numbering.",
+      "keywords": [
+        "timestampdiff",
+        "makedate",
+        "date functions",
+        "development month",
+        "development period",
+        "yoa",
+        "triangles"
+      ]
+    },
+    {
+      "id": "p05-readme",
+      "title": "Project 05 — SQL Learnings & Reference Library",
+      "project": "05",
+      "projectName": "SQL Learnings",
+      "type": "Project index",
+      "path": "05-sql-learnings/README.md",
+      "summary": "Index of reusable SQL notes, explanations, examples, common mistakes and practice exercises.",
+      "keywords": [
+        "sql",
+        "reference library",
+        "learning guides",
+        "functions",
+        "ctes",
+        "window functions",
+        "triggers",
+        "conditional aggregation"
+      ]
+    },
+    {
+      "id": "p06-roadmap",
+      "title": "Project 06 — Advanced SQL Training Programme",
+      "project": "06",
+      "projectName": "Advanced SQL Training",
+      "type": "Roadmap",
+      "path": "06-advanced-sql-training/README.md",
+      "summary": "December 2026–July 2027 curriculum across ten subjects, with practice, revision, retention checks and integrated business challenges.",
+      "keywords": [
+        "training",
+        "roadmap",
+        "december",
+        "july",
+        "ctes",
+        "multiple ctes",
+        "recursive ctes",
+        "subqueries",
+        "window functions",
+        "joins",
+        "aggregation",
+        "set operations",
+        "business logic",
+        "transformation",
+        "automation",
+        "performance"
+      ]
+    },
+    {
+      "id": "p07-overview",
+      "title": "Project 07 — Binder Development Triangles",
+      "project": "07",
+      "projectName": "Binder Triangles",
+      "type": "Project overview",
+      "path": "07-binder-triangles/README.md",
+      "summary": "SQL-driven Travel & PA premium and claims development triangle, YOA structure, cumulative measures and Power BI matrix.",
+      "keywords": [
+        "binder",
+        "triangles",
+        "premium",
+        "claims",
+        "travel",
+        "personal accident",
+        "yoa",
+        "year of account",
+        "development month",
+        "gross premium",
+        "net premium",
+        "paid claims",
+        "reserves",
+        "loss ratio",
+        "power bi",
+        "matrix"
+      ]
+    },
+    {
+      "id": "p07-sql",
+      "title": "Binder Triangle SQL Build",
+      "project": "07",
+      "projectName": "Binder Triangles",
+      "type": "SQL script",
+      "path": "07-binder-triangles/sql/03_development_and_triangle.sql",
+      "summary": "Development-month calculations, cumulative premium and paid claims, reserve treatment and triangle outputs.",
+      "keywords": [
+        "sql",
+        "development month",
+        "cumulative",
+        "window functions",
+        "premium",
+        "claims",
+        "reserves",
+        "loss ratio",
+        "yoa",
+        "aggregation"
+      ]
+    },
+    {
+      "id": "p07-log",
+      "title": "Binder Triangles — Project Log",
+      "project": "07",
+      "projectName": "Binder Triangles",
+      "type": "Project log",
+      "path": "07-binder-triangles/docs/PROJECT_LOG.md",
+      "summary": "Records design decisions, validation results, Power BI progress and outstanding scalability tests.",
+      "keywords": [
+        "project log",
+        "validation",
+        "power bi",
+        "refresh",
+        "new binder",
+        "new yoa",
+        "loss ratio",
+        "decisions",
+        "next steps"
+      ]
+    },
+    {
+      "id": "p07-powerbi",
+      "title": "Binder Triangles — Power BI Build Notes",
+      "project": "07",
+      "projectName": "Binder Triangles",
+      "type": "Build notes",
+      "path": "07-binder-triangles/docs/POWER_BI_BUILD_NOTES.md",
+      "summary": "Instructions and decisions for presenting development triangles in Power BI.",
+      "keywords": [
+        "power bi",
+        "matrix",
+        "conditional formatting",
+        "dax",
+        "development triangle",
+        "yoa",
+        "metrics",
+        "visualisation"
+      ]
+    },
+    {
+      "id": "p04-overview",
+      "title": "Insurance Data Cleansing Pipeline",
+      "project": "04",
+      "projectName": "Data Cleansing",
+      "type": "Project overview",
+      "path": "04-insurance-data-cleansing/README.md",
+      "summary": "End-to-end pipeline for raw insurance data, staging, cleansing, validation, exceptions, reconciliation and reporting.",
+      "keywords": [
+        "data cleansing",
+        "raw",
+        "staging",
+        "validation",
+        "exceptions",
+        "reconciliation",
+        "pipeline",
+        "policy",
+        "commission",
+        "premium",
+        "currency",
+        "data quality"
+      ]
+    },
+    {
+      "id": "p04-plan",
+      "title": "Data Cleansing Pipeline — Development Plan",
+      "project": "04",
+      "projectName": "Data Cleansing",
+      "type": "Development plan",
+      "path": "04-insurance-data-cleansing/documentation/development_plan.md",
+      "summary": "Agreed incremental development sequence for field-level transformation, validation, exception handling and documentation.",
+      "keywords": [
+        "development plan",
+        "staging",
+        "validation",
+        "exceptions",
+        "field mapping",
+        "pipeline",
+        "source data"
+      ]
+    },
+    {
+      "id": "p04-powerbi",
+      "title": "Data Quality — Power BI Reporting",
+      "project": "04",
+      "projectName": "Data Cleansing",
+      "type": "Reporting notes",
+      "path": "04-insurance-data-cleansing/documentation/powerbi_reporting.md",
+      "summary": "Reporting layer for processing status, field validation, remaining exceptions and release readiness.",
+      "keywords": [
+        "power bi",
+        "data quality",
+        "dashboard",
+        "exceptions",
+        "validation",
+        "reporting views",
+        "release readiness"
+      ]
+    },
+    {
+      "id": "p02-requirements",
+      "title": "Insurance Portfolio Analytics — Business Requirements",
+      "project": "02",
+      "projectName": "Portfolio Analytics",
+      "type": "Requirements",
+      "path": "02-insurance-portfolio-analytics/requirements/README.md",
+      "summary": "Business questions, reporting outputs, financial measures, assumptions and acceptance criteria.",
+      "keywords": [
+        "business requirements",
+        "portfolio",
+        "earned premium",
+        "incurred claims",
+        "loss ratio",
+        "groups",
+        "business performance",
+        "distribution channel",
+        "reporting periods",
+        "data quality"
+      ]
+    },
+    {
+      "id": "p02-model",
+      "title": "Insurance Portfolio Analytics — Data Model",
+      "project": "02",
+      "projectName": "Portfolio Analytics",
+      "type": "Data model",
+      "path": "02-insurance-portfolio-analytics/data-model/README.md",
+      "summary": "Database architecture, entities, relationships and data grain for insurance portfolio reporting.",
+      "keywords": [
+        "data model",
+        "grain",
+        "entities",
+        "relationships",
+        "broker",
+        "handler",
+        "business",
+        "class of business",
+        "database design"
+      ]
+    },
+    {
+      "id": "p02-overview",
+      "title": "Insurance Portfolio Analytics",
+      "project": "02",
+      "projectName": "Portfolio Analytics",
+      "type": "Project overview",
+      "path": "02-insurance-portfolio-analytics/README.md",
+      "summary": "Portfolio database and management information for underwriting, policies, premiums, claims and broker performance.",
+      "keywords": [
+        "portfolio analytics",
+        "underwriting",
+        "policies",
+        "premiums",
+        "claims",
+        "broker performance",
+        "commission",
+        "brokerage",
+        "loss ratio",
+        "management reporting"
+      ]
+    },
+    {
+      "id": "p01-overview",
+      "title": "BDX Runoff — Business Analysis & Data Design",
+      "project": "01",
+      "projectName": "BDX Runoff",
+      "type": "Project overview",
+      "path": "01-bdx-runoff/README.md",
+      "summary": "Insurance settlement and bordereaux reporting, business requirements, process design, validation and reconciliation.",
+      "keywords": [
+        "bdx",
+        "bordereaux",
+        "runoff",
+        "settlement",
+        "paid bdx",
+        "lpas",
+        "bsm",
+        "requirements",
+        "acceptance criteria",
+        "reconciliation",
+        "controls"
+      ]
+    },
+    {
+      "id": "p03-overview",
+      "title": "GadgetClient — Data Mapping & Process Automation",
+      "project": "03",
+      "projectName": "GadgetClient",
+      "type": "Project overview",
+      "path": "03-gadgetclient-data-mapping.md",
+      "summary": "Proof of concept for configurable client data mapping, standardisation, validation and reporting workflows.",
+      "keywords": [
+        "data mapping",
+        "automation",
+        "client files",
+        "standardisation",
+        "validation",
+        "exception handling",
+        "reprocessing",
+        "bordereaux"
+      ]
+    }
+  ]
+}
