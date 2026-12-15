@@ -2,7 +2,7 @@
 
 ## Personal Website
 
-This repository also contains my professional portfolio website in [index.html](./index.html). The site introduces my business analysis and data experience, selected insurance projects, professional background and contact links.
+This repository also contains my professional portfolio website in [index.html](./index.html). The site introduces my business analysis and data experience, selected insurance projects, professional background and contact links.\n\nThe [Knowledge Hub](./knowledge-hub/) provides a searchable index of SQL learning notes, project documentation and reusable technical references.
 
 ### Publish with GitHub Pages
 1. Open this repository's **Settings → Pages**.
