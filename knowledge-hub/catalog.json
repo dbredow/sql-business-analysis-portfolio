@@ -486,7 +486,7 @@
       "project": "03",
       "projectName": "GadgetClient",
       "type": "Project overview",
-      "path": "03-gadgetclient-data-mapping.md",
+      "path": "03-gadgetclient-data-mapping/README.md",
       "summary": "Proof of concept for configurable client data mapping, standardisation, validation and reporting workflows.",
       "keywords": [
         "data mapping",
