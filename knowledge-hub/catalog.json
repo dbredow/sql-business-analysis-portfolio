@@ -1,8 +1,35 @@
 {
   "version": 1,
-  "updated": "2026-12-15",
+  "updated": "2026-12-18",
   "description": "Curated searchable index of the business analysis and data portfolio. GitHub Markdown and SQL files remain the source of truth.",
   "items": [
+    {
+      "id": "p05-left-join-exists",
+      "title": "LEFT JOIN vs EXISTS — Asking the Business Question First",
+      "project": "05",
+      "projectName": "SQL Learnings",
+      "type": "Learning guide",
+      "path": "05-sql-learnings/documentation/left_join_vs_exists_business_question_first.md",
+      "summary": "Compare JOIN, LEFT JOIN, EXISTS and NOT EXISTS using policy and claims examples; cover one-to-many duplication, ON versus WHERE, aggregation CTEs and choosing the right pattern from the business requirement.",
+      "keywords": [
+        "left join",
+        "inner join",
+        "exists",
+        "not exists",
+        "subquery",
+        "correlated subquery",
+        "anti join",
+        "one-to-many",
+        "duplicates",
+        "data grain",
+        "aggregation",
+        "cte",
+        "claims",
+        "policy",
+        "mysql",
+        "business logic"
+      ]
+    },
     {
       "id": "p05-cast-nulls-aggregates",
       "title": "A Chilled Guide to CAST(), NULLs and Aggregate Functions",
